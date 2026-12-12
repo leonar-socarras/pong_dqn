@@ -507,7 +507,7 @@ salud a cada evaluación: hoy el mismo error se vería en el paso 50.000.
 
 ## 8. Antes de Pong: lo que se aprendió en LunarLander
 
-En el Taller 1 ([leonarsomo/mountain_car](https://github.com/leonarsomo/mountain_car))
+En el Taller 1 ([leonar-socarras/mountain_car](https://github.com/leonar-socarras/mountain_car))
 vimos que entrenar de más degradaba la tabla de Q-Learning en vez de afinarla, y por eso
 separamos allí la evaluación final del entrenamiento. Antes de cambiar de ambiente en este
 taller entrenamos DQN y Double DQN en LunarLander-v3, y tres resultados de ese trabajo
